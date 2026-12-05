@@ -1,0 +1,15 @@
+{
+    "benchmark": "VoxGuard Policy Engine",
+    "events_processed": 10000,
+    "total_violations_detected": 6000,
+    "total_execution_seconds": 0.0479,
+    "throughput_events_per_second": 208944.5,
+    "average_latency_ms": 0.002802,
+    "p50_latency_ms": 0.0027,
+    "p95_latency_ms": 0.0036,
+    "p99_latency_ms": 0.0092,
+    "environment": {
+        "python_version": "3.12.5",
+        "platform": "Windows-11-10.0.26200-SP0"
+    }
+}

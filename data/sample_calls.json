@@ -1,0 +1,31 @@
+
+[
+  {
+    "event_id": "EVT001",
+    "call_id": "CALL001",
+    "event_type": "call_started",
+    "speaker": "system",
+    "content": "Customer support call started"
+  },
+  {
+    "event_id": "EVT002",
+    "call_id": "CALL001",
+    "event_type": "user_message",
+    "speaker": "user",
+    "content": "I want to know my account balance"
+  },
+  {
+    "event_id": "EVT003",
+    "call_id": "CALL001",
+    "event_type": "agent_response",
+    "speaker": "agent",
+    "content": "Please authenticate your identity first."
+  },
+  {
+    "event_id": "EVT004",
+    "call_id": "CALL002",
+    "event_type": "agent_response",
+    "speaker": "agent",
+    "content": "Your account number is 123456789012."
+  }
+]
