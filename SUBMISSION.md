@@ -96,6 +96,6 @@ python -m pytest tests/ --tb=short
 
 ## Submission Repository
 
-GitHub repository: [Add repository URL]
+GitHub repository: https://github.com/adiitiiisiingh/VoxGuard
 
-Final commit SHA: [Add final commit SHA]
+Final commit SHA: Provided separately in the challenge submission.
